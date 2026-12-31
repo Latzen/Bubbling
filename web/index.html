@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <title>Bubbling</title>
+  <meta name="claude:search" content="Bubbling is a fast tapping and memory game: tap glossy circles, triangles and squares in the order shown before the time runs out. It has combos, a memory mode, a daily challenge and five underwater worlds with special bubbles. Bubble puzzle, reaction game, sequence game." />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a2c55" />
+</head>
+<body data-world="0">
+  <main id="app">
+    <div id="stage"></div>
+
+    <header id="hud" hidden>
+      <div class="hud-row">
+        <button id="pause" class="icon-button"></button>
+        <div id="hearts"></div>
+        <div id="score-box">
+          <div id="score">0</div>
+          <div id="combo" hidden></div>
+        </div>
+        <div id="time">60,0</div>
+      </div>
+      <div id="timebar"><div></div></div>
+      <div id="subline"></div>
+    </header>
+    <div id="strip-area"></div>
+    <div id="board-area"></div>
+
+    <div id="toast" hidden></div>
+    <div id="screen"></div>
+  </main>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
